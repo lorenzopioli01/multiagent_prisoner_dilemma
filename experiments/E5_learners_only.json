@@ -1,0 +1,111 @@
+{
+  "description": "Learners alone: reference and five variants.",
+  "runs": 5,
+  "warmup": 2300,
+  "experiments": [
+    {
+      "name": "Reference",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Longer run, 6000 episodes",
+      "config": {
+        "episodes": 6000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "gamma 0.99",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0,
+        "gamma": 0.99,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Fast exploration decay 0.99",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.99,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Medium exploration decay 0.995",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.995,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Memory kept across episodes",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0,
+        "reset_memory": false,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    }
+  ]
+}

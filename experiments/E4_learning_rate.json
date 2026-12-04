@@ -1,0 +1,115 @@
+{
+  "description": "Learning rate 0.05, 0.1 and 0.3, against TitForTat and among learners.",
+  "runs": 5,
+  "warmup": 2300,
+  "experiments": [
+    {
+      "name": "Learner vs TitForTat, alpha 0.05",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 3000,
+        "eps_decay": 0.998,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "lr": 0.05
+      }
+    },
+    {
+      "name": "Learner vs TitForTat, alpha 0.1",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 3000,
+        "eps_decay": 0.998,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "lr": 0.1
+      }
+    },
+    {
+      "name": "Learner vs TitForTat, alpha 0.3",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 3000,
+        "eps_decay": 0.998,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "lr": 0.3
+      }
+    },
+    {
+      "name": "Learner only, alpha 0.05",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 3000,
+        "eps_decay": 0.998,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0,
+        "lr": 0.05
+      }
+    },
+    {
+      "name": "Learner only, alpha 0.1",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 3000,
+        "eps_decay": 0.998,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0,
+        "lr": 0.1
+      }
+    },
+    {
+      "name": "Learner only, alpha 0.3",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 3000,
+        "eps_decay": 0.998,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0,
+        "lr": 0.3
+      }
+    }
+  ]
+}

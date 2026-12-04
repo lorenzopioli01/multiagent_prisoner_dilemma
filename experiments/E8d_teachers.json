@@ -1,0 +1,187 @@
+{
+  "description": "k TitForTat and 60 - k learners, with one table and with one table per partner.",
+  "runs": 3,
+  "warmup": 2300,
+  "experiments": [
+    {
+      "name": "0 TitForTat, one table",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_Unforgiving": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "pop_TitForTat": 0,
+        "pop_Learner": 60,
+        "shared_table": true
+      }
+    },
+    {
+      "name": "3 TitForTat, one table",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_Unforgiving": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "pop_TitForTat": 3,
+        "pop_Learner": 57,
+        "shared_table": true
+      }
+    },
+    {
+      "name": "6 TitForTat, one table",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_Unforgiving": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "pop_TitForTat": 6,
+        "pop_Learner": 54,
+        "shared_table": true
+      }
+    },
+    {
+      "name": "12 TitForTat, one table",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_Unforgiving": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "pop_TitForTat": 12,
+        "pop_Learner": 48,
+        "shared_table": true
+      }
+    },
+    {
+      "name": "20 TitForTat, one table",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_Unforgiving": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "pop_TitForTat": 20,
+        "pop_Learner": 40,
+        "shared_table": true
+      }
+    },
+    {
+      "name": "0 TitForTat, one table per partner",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_Unforgiving": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "pop_TitForTat": 0,
+        "pop_Learner": 60,
+        "shared_table": false
+      }
+    },
+    {
+      "name": "3 TitForTat, one table per partner",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_Unforgiving": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "pop_TitForTat": 3,
+        "pop_Learner": 57,
+        "shared_table": false
+      }
+    },
+    {
+      "name": "6 TitForTat, one table per partner",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_Unforgiving": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "pop_TitForTat": 6,
+        "pop_Learner": 54,
+        "shared_table": false
+      }
+    },
+    {
+      "name": "12 TitForTat, one table per partner",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_Unforgiving": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "pop_TitForTat": 12,
+        "pop_Learner": 48,
+        "shared_table": false
+      }
+    },
+    {
+      "name": "20 TitForTat, one table per partner",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_Unforgiving": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "pop_TitForTat": 20,
+        "pop_Learner": 40,
+        "shared_table": false
+      }
+    }
+  ]
+}

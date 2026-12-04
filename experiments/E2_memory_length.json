@@ -1,0 +1,367 @@
+{
+  "description": "E1 repeated with LearnerExt and a memory of 2, 3, 4 and 5 games.",
+  "runs": 5,
+  "warmup": 2300,
+  "experiments": [
+    {
+      "name": "LearnerExt vs Cooperator, memory 2",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 50,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 2
+      }
+    },
+    {
+      "name": "LearnerExt vs Defector, memory 2",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 50,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 2
+      }
+    },
+    {
+      "name": "LearnerExt vs TitForTat, memory 2",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 2
+      }
+    },
+    {
+      "name": "LearnerExt vs Unforgiving, memory 2",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 2
+      }
+    },
+    {
+      "name": "LearnerExt only, memory 2",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 60,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 2
+      }
+    },
+    {
+      "name": "LearnerExt vs Cooperator, memory 3",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 50,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 3
+      }
+    },
+    {
+      "name": "LearnerExt vs Defector, memory 3",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 50,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 3
+      }
+    },
+    {
+      "name": "LearnerExt vs TitForTat, memory 3",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 3
+      }
+    },
+    {
+      "name": "LearnerExt vs Unforgiving, memory 3",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 3
+      }
+    },
+    {
+      "name": "LearnerExt only, memory 3",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 60,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 3
+      }
+    },
+    {
+      "name": "LearnerExt vs Cooperator, memory 4",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 50,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 4
+      }
+    },
+    {
+      "name": "LearnerExt vs Defector, memory 4",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 50,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 4
+      }
+    },
+    {
+      "name": "LearnerExt vs TitForTat, memory 4",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 4
+      }
+    },
+    {
+      "name": "LearnerExt vs Unforgiving, memory 4",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 4
+      }
+    },
+    {
+      "name": "LearnerExt only, memory 4",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 60,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 4
+      }
+    },
+    {
+      "name": "LearnerExt vs Cooperator, memory 5",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 50,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 5
+      }
+    },
+    {
+      "name": "LearnerExt vs Defector, memory 5",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 50,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 5
+      }
+    },
+    {
+      "name": "LearnerExt vs TitForTat, memory 5",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 5
+      }
+    },
+    {
+      "name": "LearnerExt vs Unforgiving, memory 5",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 5
+      }
+    },
+    {
+      "name": "LearnerExt only, memory 5",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 60,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "ext_history": 5
+      }
+    }
+  ]
+}

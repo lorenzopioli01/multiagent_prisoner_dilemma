@@ -1,0 +1,109 @@
+{
+  "description": "Mixed population with 0 to 60 Defectors, and two invasions.",
+  "runs": 5,
+  "warmup": 2300,
+  "experiments": [
+    {
+      "name": "0 Defectors",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 0,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    },
+    {
+      "name": "10 Defectors",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 10,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    },
+    {
+      "name": "30 Defectors",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 30,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    },
+    {
+      "name": "60 Defectors",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 60,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    },
+    {
+      "name": "2 Defectors invade TitForTat",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 2,
+        "pop_TitForTat": 58,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    },
+    {
+      "name": "2 Defectors invade Cooperators",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 58,
+        "pop_Defector": 2,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 0,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    }
+  ]
+}

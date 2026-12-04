@@ -1,0 +1,149 @@
+{
+  "description": "One Q-table for all partners, against one fixed strategy.",
+  "runs": 5,
+  "warmup": 2300,
+  "experiments": [
+    {
+      "name": "Shared table vs Cooperator",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 50,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "shared_table": true
+      }
+    },
+    {
+      "name": "Shared table vs Defector",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 50,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "shared_table": true
+      }
+    },
+    {
+      "name": "Shared table vs TitForTat",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "shared_table": true
+      }
+    },
+    {
+      "name": "Shared table vs Unforgiving",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "shared_table": true
+      }
+    },
+    {
+      "name": "Per-partner vs TitForTat, fast decay",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.99,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Shared table vs TitForTat, fast decay",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.99,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "shared_table": true
+      }
+    },
+    {
+      "name": "Per-partner vs Unforgiving, fast decay",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.99,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Shared table vs Unforgiving, fast decay",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.99,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "shared_table": true
+      }
+    }
+  ]
+}

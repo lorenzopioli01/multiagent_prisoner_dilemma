@@ -1,0 +1,151 @@
+{
+  "description": "Discount factor 0, 0.5, 0.9 and 0.99, against TitForTat and in a mixed population.",
+  "runs": 5,
+  "warmup": 2300,
+  "experiments": [
+    {
+      "name": "Learner vs TitForTat, gamma 0",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "gamma": 0,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Learner vs TitForTat, gamma 0.5",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "gamma": 0.5,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Learner vs TitForTat, gamma 0.9",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "gamma": 0.9,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Learner vs TitForTat, gamma 0.99",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0,
+        "gamma": 0.99,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Baseline, gamma 0",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 10,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "gamma": 0,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    },
+    {
+      "name": "Baseline, gamma 0.5",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 10,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "gamma": 0.5,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    },
+    {
+      "name": "Baseline, gamma 0.9",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 10,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "gamma": 0.9,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    },
+    {
+      "name": "Baseline, gamma 0.99",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 10,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "gamma": 0.99,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "description": "Learners alone for 10,000 episodes.",
+  "runs": 3,
+  "warmup": 2300,
+  "experiments": [
+    {
+      "name": "Learner only, 10000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 10000,
+        "eps_decay": 0.998,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0
+      }
+    }
+  ]
+}

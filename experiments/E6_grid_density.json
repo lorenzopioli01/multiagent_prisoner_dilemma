@@ -1,0 +1,92 @@
+{
+  "description": "Mixed population on grids from 10x10 (60% full) to 50x50 (2% full).",
+  "runs": 5,
+  "warmup": 2300,
+  "experiments": [
+    {
+      "name": "Grid 10x10 (60% full)",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 10,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "grid_rows": 10,
+        "grid_cols": 10
+      }
+    },
+    {
+      "name": "Grid 15x15 (27% full)",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 10,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "grid_rows": 15,
+        "grid_cols": 15
+      }
+    },
+    {
+      "name": "Grid 20x20 (15% full)",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 10,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "grid_rows": 20,
+        "grid_cols": 20
+      }
+    },
+    {
+      "name": "Grid 30x30 (7% full)",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 10,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "grid_rows": 30,
+        "grid_cols": 30
+      }
+    },
+    {
+      "name": "Grid 50x50 (2% full)",
+      "config": {
+        "episodes": 3000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 10,
+        "pop_Defector": 10,
+        "pop_TitForTat": 10,
+        "pop_Unforgiving": 10,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 10,
+        "grid_rows": 50,
+        "grid_cols": 50
+      }
+    }
+  ]
+}

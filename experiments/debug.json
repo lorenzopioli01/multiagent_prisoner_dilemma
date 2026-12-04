@@ -1,0 +1,24 @@
+{
+  "description": "Tiny experiment for step-by-step debugging: 1 learner and 3 TitForTat on a 3 x 3 grid, 5 ticks per episode.",
+  "runs": 1,
+  "warmup": 0,
+  "experiments": [
+    {
+      "name": "Debug: Learner vs TitForTat",
+      "config": {
+        "episodes": 3,
+        "ticks_per_episode": 5,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 3,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 1,
+        "pop_LearnerExt": 0,
+        "grid_rows": 3,
+        "grid_cols": 3
+      }
+    }
+  ]
+}

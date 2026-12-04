@@ -1,0 +1,44 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Applicazione (GUI)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/gui.py",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "Debug esperimento",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_experiments.py",
+      "args": [
+        "experiments/debug.json",
+        "--out",
+        "results/debug"
+      ],
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true,
+      "preLaunchTask": "clean results/debug"
+    },
+    {
+      "name": "Flow (flowtrace)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/../flowtrace/flowtrace.py",
+      "args": [
+        "--html",
+        "results/flow.html",
+        "run_experiments.py",
+        "experiments/debug.json",
+        "--out",
+        "results/debug"
+      ],
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true,
+      "preLaunchTask": "clean results/debug"
+    }
+  ]
+}

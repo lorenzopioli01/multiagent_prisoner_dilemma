@@ -1,0 +1,25 @@
+{
+  "description": "One Q-table for all partners, learners alone.",
+  "runs": 3,
+  "warmup": 2300,
+  "experiments": [
+    {
+      "name": "Shared table, learners only",
+      "config": {
+        "episodes": 6000,
+        "ticks_per_episode": 200,
+        "eps_decay": 0.998,
+        "seed": 0,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 60,
+        "pop_LearnerExt": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "shared_table": true
+      }
+    }
+  ]
+}

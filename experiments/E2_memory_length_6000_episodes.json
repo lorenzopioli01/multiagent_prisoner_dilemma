@@ -1,0 +1,185 @@
+{
+  "description": "Memory 1 to 5 against TitForTat and Unforgiving with twice the time to explore.",
+  "runs": 3,
+  "warmup": 4600,
+  "experiments": [
+    {
+      "name": "Learner vs TitForTat, memory 1, 6000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 6000,
+        "eps_decay": 0.999,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0
+      }
+    },
+    {
+      "name": "Learner vs Unforgiving, memory 1, 6000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 6000,
+        "eps_decay": 0.999,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 10,
+        "pop_LearnerExt": 0
+      }
+    },
+    {
+      "name": "LearnerExt vs TitForTat, memory 2, 6000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 6000,
+        "eps_decay": 0.999,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "ext_history": 2
+      }
+    },
+    {
+      "name": "LearnerExt vs Unforgiving, memory 2, 6000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 6000,
+        "eps_decay": 0.999,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "ext_history": 2
+      }
+    },
+    {
+      "name": "LearnerExt vs TitForTat, memory 3, 6000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 6000,
+        "eps_decay": 0.999,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "ext_history": 3
+      }
+    },
+    {
+      "name": "LearnerExt vs Unforgiving, memory 3, 6000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 6000,
+        "eps_decay": 0.999,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "ext_history": 3
+      }
+    },
+    {
+      "name": "LearnerExt vs TitForTat, memory 4, 6000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 6000,
+        "eps_decay": 0.999,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "ext_history": 4
+      }
+    },
+    {
+      "name": "LearnerExt vs Unforgiving, memory 4, 6000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 6000,
+        "eps_decay": 0.999,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "ext_history": 4
+      }
+    },
+    {
+      "name": "LearnerExt vs TitForTat, memory 5, 6000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 6000,
+        "eps_decay": 0.999,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 50,
+        "pop_Unforgiving": 0,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "ext_history": 5
+      }
+    },
+    {
+      "name": "LearnerExt vs Unforgiving, memory 5, 6000 episodes",
+      "config": {
+        "ticks_per_episode": 200,
+        "seed": 0,
+        "grid_rows": 10,
+        "grid_cols": 10,
+        "episodes": 6000,
+        "eps_decay": 0.999,
+        "pop_Cooperator": 0,
+        "pop_Defector": 0,
+        "pop_TitForTat": 0,
+        "pop_Unforgiving": 50,
+        "pop_Learner": 0,
+        "pop_LearnerExt": 10,
+        "ext_history": 5
+      }
+    }
+  ]
+}
